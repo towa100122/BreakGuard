@@ -4,10 +4,14 @@ Windows 11用の休憩タイマー。RustとMicrosoftのWindows ReactorでWinUI 
 
 ## ダウンロード
 
-- [BreakGuard 2.5.1 x64 版（EXE）](https://github.com/towa100122/BreakGuard/releases/download/v2.5.1/BreakGuard_2.5.1_x64.exe)
-- [BreakGuard 2.5.1 ARM64 版（EXE）](https://github.com/towa100122/BreakGuard/releases/download/v2.5.1/BreakGuard_2.5.1_arm64.exe)
+Windows 11 用。BreakGuard を起動する前に、使う EXE と同じアーキテクチャの Windows App Runtime 2（2.6.4 以降）をインストールする。
 
-Windows 11 用。実行には EXE と同じアーキテクチャの Microsoft Windows App Runtime 2（2.6.4 以降）が必要。
+| アーキテクチャ | BreakGuard 2.5.1 | Windows App Runtime 2.7.2（Microsoft 公式） |
+| --- | --- | --- |
+| x64（Intel・AMD 搭載 PC） | [x64 版 EXE](https://github.com/towa100122/BreakGuard/releases/download/v2.5.1/BreakGuard_2.5.1_x64.exe) | [x64 インストーラー](https://aka.ms/windowsappsdk/2.7/2.7.2/windowsappruntimeinstall-x64.exe) |
+| ARM64（Snapdragon 搭載 PC など） | [ARM64 版 EXE](https://github.com/towa100122/BreakGuard/releases/download/v2.5.1/BreakGuard_2.5.1_arm64.exe) | [ARM64 インストーラー](https://aka.ms/windowsappsdk/2.7/2.7.2/windowsappruntimeinstall-arm64.exe) |
+
+[Microsoft Learn のランタイム配布一覧](https://learn.microsoft.com/en-us/windows/apps/windows-app-sdk/downloads#stable-release)
 
 スタートアップには `breakguard.exe --background` を登録する。通知領域とタイマーが動き始め、画面を開くか休憩を予告する段階でWinUI 3を読み込む。ウィンドウを閉じると通知領域に常駐する。終了するには、通知領域でBreakGuardを右クリックして「終了」を選ぶ。休憩中に緊急で解除するには `Ctrl + Alt + Shift + F12` を押すか、別プロセスから `breakguard.exe --unlock` を実行する。`breakguard.exe --force-restore` で、終了後に残った明るさの状態も復元できる。
 
