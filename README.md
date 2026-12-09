@@ -4,9 +4,10 @@ Windows 11用の休憩タイマー。RustとMicrosoftのWindows ReactorでWinUI 
 
 ## ダウンロード
 
-[BreakGuard 2.5.1 ARM64 版（EXE）](https://github.com/towa100122/BreakGuard/releases/download/v2.5.1/BreakGuard_2.5.1_arm64.exe)
+- [BreakGuard 2.5.1 x64 版（EXE）](https://github.com/towa100122/BreakGuard/releases/download/v2.5.1/BreakGuard_2.5.1_x64.exe)
+- [BreakGuard 2.5.1 ARM64 版（EXE）](https://github.com/towa100122/BreakGuard/releases/download/v2.5.1/BreakGuard_2.5.1_arm64.exe)
 
-Windows 11 ARM64 用。実行には ARM64 版の Microsoft Windows App Runtime 2（2.6.4 以降）が必要。
+Windows 11 用。実行には EXE と同じアーキテクチャの Microsoft Windows App Runtime 2（2.6.4 以降）が必要。
 
 スタートアップには `breakguard.exe --background` を登録する。通知領域とタイマーが動き始め、画面を開くか休憩を予告する段階でWinUI 3を読み込む。ウィンドウを閉じると通知領域に常駐する。終了するには、通知領域でBreakGuardを右クリックして「終了」を選ぶ。休憩中に緊急で解除するには `Ctrl + Alt + Shift + F12` を押すか、別プロセスから `breakguard.exe --unlock` を実行する。`breakguard.exe --force-restore` で、終了後に残った明るさの状態も復元できる。
 
